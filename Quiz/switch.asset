@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af9c22ead2c93e745a71ef7d18c5ad44, type: 3}
+  m_Name: switch
+  m_EditorClassIdentifier: 
+  questionText: "switch\u6587\u3067\u6B21\u306Ecase\u306B\u7A81\u304D\u629C\u3051\u306A\u3044\u305F\u3081\u306B\u5FC5\u8981\u306A\u306E\u306F\uFF1F"
+  codeText: 
+  choiceA: stop;
+  choiceB: break;
+  choiceC: return;
+  correctIndex: 1
+  explanation: "case\u672B\u5C3E\u306B break;"
+  onCorrectEffect: 5
+  onWrongEffect: 1

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af9c22ead2c93e745a71ef7d18c5ad44, type: 3}
+  m_Name: if2
+  m_EditorClassIdentifier: 
+  questionText: "x\u304C10\u3088\u308A\u5927\u304D\u3044\u3068\u304D\u306B\u5B9F\u884C\u3059\u308Bif\u6587\u306F\uFF1F"
+  codeText: 
+  choiceA: if x > 10 {}
+  choiceB: if (x > 10) {}
+  choiceC: if (x > 10) then {}
+  correctIndex: 1
+  explanation: "Java\u306F if (\u6761\u4EF6) { } \u306E\u5F62\u3002"
+  onCorrectEffect: 5
+  onWrongEffect: 3
